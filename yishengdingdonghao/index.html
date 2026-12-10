@@ -1,0 +1,1023 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>叮咚影院_沉浸式家庭影音体验_城市私享观影空间</title>
+<meta name="description" content="叮咚影院是专注沉浸式观影与私享影音体验的品牌官网，提供激光巨幕、全景声影厅、主题片单与会员服务，覆盖多城门店，让每一次观影都成为值得期待的小惊喜。">
+<meta name="keywords" content="叮咚影院,沉浸式观影,私享影厅,激光巨幕,全景声,家庭影音,影院会员">
+<meta name="theme-color" content="#1b2140">
+<link rel="canonical" href="https://www.dingdong-cinema.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "叮咚影院",
+  "description": "叮咚影院是专注沉浸式观影与私享影音体验的品牌，提供激光巨幕、全景声影厅、主题片单与会员服务。",
+  "url": "https://www.dingdong-cinema.example/",
+  "slogan": "一声叮咚，好戏开场",
+  "foundingDate": "2016",
+  "areaServed": "中国",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "12680"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#2f3fd6;
+    --brand-deep:#1b2140;
+    --brand-soft:#e8ebff;
+    --accent:#ff6b4a;
+    --accent-soft:#ffe6df;
+    --ink:#1b2140;
+    --ink-2:#3d4566;
+    --muted:#6b7391;
+    --line:#dfe3f2;
+    --bg:#f6f7fc;
+    --white:#ffffff;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(27,33,64,.08);
+    --shadow-hover:0 18px 44px rgba(47,63,214,.18);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{text-decoration:underline}
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+  h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.5px}
+  h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+  p{margin:0 0 1em;color:var(--ink-2)}
+  ul{margin:0 0 1em;padding-left:1.2em}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+  .section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+  .section-head{max-width:760px;margin-bottom:2rem}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.18em;
+    color:var(--brand);background:var(--brand-soft);
+    padding:.32rem .8rem;border-radius:999px;font-weight:700;margin-bottom:.9rem;
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.78rem 1.5rem;border-radius:999px;border:1px solid transparent;
+    background:var(--brand);color:#fff;font-weight:600;font-size:.95rem;
+    cursor:pointer;transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+    text-decoration:none;
+  }
+  .btn:hover{background:#2634b8;box-shadow:var(--shadow-hover);transform:translateY(-2px);text-decoration:none}
+  .btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+  .btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep)}
+  .btn.light{background:#fff;color:var(--brand-deep)}
+  .btn.light:hover{background:var(--brand-soft)}
+  .btn:active{transform:translateY(0)}
+
+  /* -------- header -------- */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;gap:1rem;height:68px}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;
+    color:var(--brand-deep);text-decoration:none;letter-spacing:.5px;white-space:nowrap;
+  }
+  .logo:hover{text-decoration:none}
+  .logo-dot{
+    width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+    background:linear-gradient(140deg,var(--brand),#6c7bff 60%,var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+    box-shadow:0 6px 16px rgba(47,63,214,.35);
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.5rem .78rem;border-radius:10px;
+    color:var(--ink-2);font-size:.93rem;font-weight:500;text-decoration:none;
+    transition:background .18s,color .18s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+  .nav-cta{margin-left:.4rem}
+  .nav-cta .btn{padding:.6rem 1.15rem;font-size:.88rem}
+  .burger{
+    display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+    width:44px;height:44px;border-radius:12px;cursor:pointer;padding:0;
+    align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .22s,opacity .22s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .mobile-menu{display:none;border-top:1px solid var(--line);background:#fff}
+  .mobile-menu.open{display:block}
+  .mobile-menu ul{list-style:none;margin:0;padding:.6rem 1.15rem 1.1rem;display:grid;gap:.15rem}
+  .mobile-menu a{display:block;padding:.7rem .6rem;border-radius:10px;color:var(--ink-2);font-weight:500}
+  .mobile-menu a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+
+  /* -------- hero -------- */
+  .hero{
+    position:relative;overflow:hidden;color:#eef0ff;
+    background:
+      radial-gradient(900px 420px at 82% 8%, rgba(255,107,74,.28), transparent 62%),
+      radial-gradient(760px 420px at 8% 92%, rgba(108,123,255,.32), transparent 60%),
+      linear-gradient(150deg,#131736 0%,#1e2550 48%,#2a2f6b 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+    background-size:64px 64px;mask-image:radial-gradient(circle at 60% 40%,#000,transparent 78%);
+  }
+  .hero-inner{
+    position:relative;z-index:1;
+    display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.4rem);
+    align-items:center;padding:clamp(2.8rem,7vw,5.4rem) 0 clamp(3rem,7vw,5rem);
+  }
+  .hero h1{color:#fff}
+  .hero h1 em{font-style:normal;color:#ffb8a5}
+  .hero p.lead{color:#c8cef4;font-size:clamp(.98rem,1.6vw,1.08rem);max-width:37em}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.3rem 0 1.6rem}
+  .hero-tags span{
+    font-size:.8rem;padding:.35rem .8rem;border-radius:999px;
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#dfe3ff;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+  .hero-note{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.14)}
+  .hero-note div strong{display:block;font-size:1.4rem;color:#fff;line-height:1.2}
+  .hero-note div span{font-size:.8rem;color:#a9b1e0}
+  .hero-visual{position:relative}
+  .hero-visual .frame{
+    border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.16);
+    box-shadow:0 30px 70px rgba(5,8,25,.55);
+    background:#10132b;
+  }
+  .hero-visual .frame img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-badge{
+    position:absolute;left:-14px;bottom:22px;
+    background:#fff;color:var(--ink);border-radius:14px;padding:.75rem 1rem;
+    box-shadow:0 16px 36px rgba(5,8,25,.38);display:flex;align-items:center;gap:.65rem;font-size:.85rem;
+  }
+  .hero-badge b{color:var(--brand);font-size:1.1rem}
+  .hero-badge i{display:block;font-style:normal;color:var(--muted);font-size:.75rem}
+
+  /* -------- marquee strip -------- */
+  .strip{background:var(--brand-deep);color:#aab2dd;font-size:.85rem}
+  .strip .wrap{display:flex;gap:2rem;flex-wrap:wrap;justify-content:center;padding-top:.8rem;padding-bottom:.8rem}
+  .strip span{display:inline-flex;align-items:center;gap:.45rem}
+  .strip b{color:#fff;font-weight:600}
+
+  /* -------- cards / grids -------- */
+  .grid{display:grid;gap:1.25rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;box-shadow:var(--shadow);
+    transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9d0f7}
+  .card h3{margin-bottom:.5rem}
+  .card p:last-child{margin-bottom:0}
+  .icon-badge{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:1.15rem;margin-bottom:1rem;
+  }
+  .card.accent .icon-badge{background:var(--accent-soft);color:#d8452a}
+
+  /* cinema halls cards */
+  .hall{overflow:hidden;padding:0;display:flex;flex-direction:column}
+  .hall img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+  .hall:hover img{transform:scale(1.045)}
+  .hall-body{padding:1.25rem 1.35rem 1.4rem;display:flex;flex-direction:column;flex:1}
+  .hall-body h3{margin-bottom:.35rem}
+  .hall-meta{font-size:.8rem;color:var(--muted);margin-bottom:.7rem;display:flex;flex-wrap:wrap;gap:.6rem}
+  .hall-meta span{background:var(--bg);border-radius:999px;padding:.15rem .6rem}
+  .hall-body p{font-size:.92rem}
+  .hall-body .btn{margin-top:auto;align-self:flex-start;padding:.5rem 1.05rem;font-size:.85rem}
+
+  /* tabs + film list */
+  .tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+  .tab{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.5rem 1.05rem;border-radius:999px;font-size:.88rem;font-weight:500;cursor:pointer;
+    transition:all .18s ease;
+  }
+  .tab:hover{border-color:var(--brand);color:var(--brand)}
+  .tab[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,63,214,.25)}
+  .tab:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .film{display:flex;gap:1.15rem;align-items:flex-start;padding:1.15rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);transition:box-shadow .2s,border-color .2s}
+  .film:hover{box-shadow:var(--shadow);border-color:#c9d0f7}
+  .film img{width:120px;aspect-ratio:3/4;object-fit:cover;border-radius:12px;flex:0 0 auto}
+  .film h3{font-size:1.02rem;margin-bottom:.3rem}
+  .film .tagline{font-size:.78rem;color:var(--brand);font-weight:600;margin-bottom:.4rem}
+  .film p{font-size:.88rem;margin-bottom:.5rem}
+  .film .tiny{font-size:.76rem;color:var(--muted)}
+  .hidden{display:none !important}
+
+  /* split feature */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+  .checklist{list-style:none;padding:0;margin:1.2rem 0 1.6rem;display:grid;gap:.7rem}
+  .checklist li{display:flex;gap:.7rem;align-items:flex-start;color:var(--ink-2);font-size:.95rem}
+  .checklist li::before{
+    content:"✓";flex:0 0 22px;width:22px;height:22px;border-radius:50%;
+    background:var(--brand-soft);color:var(--brand);font-size:.8rem;font-weight:800;
+    display:grid;place-items:center;margin-top:.22rem;
+  }
+
+  /* numbers */
+  .stats{background:linear-gradient(140deg,#1b2140,#2b3376);color:#dfe3ff;border-radius:24px;padding:clamp(1.8rem,4vw,2.8rem)}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+  .stats-grid strong{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);color:#fff;line-height:1.2}
+  .stats-grid span{font-size:.82rem;color:#aab2dd}
+
+  /* engagement bar */
+  .engage{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+  .chip{
+    display:inline-flex;align-items:center;gap:.4rem;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42rem .9rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+    transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .chip.on{background:var(--accent-soft);border-color:#ffb9a8;color:#c8401f}
+  .chip.saved{background:var(--brand-soft);border-color:#b9c1fb;color:var(--brand-deep)}
+
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover{background:var(--bg)}
+  .faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+  .faq-q .sign{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:1rem;transition:transform .2s}
+  .faq-item.open .faq-q .sign{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+  .faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.92rem}
+
+  /* comment / toast */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,26px);
+    background:var(--brand-deep);color:#fff;padding:.7rem 1.25rem;border-radius:999px;
+    font-size:.86rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:200;
+    box-shadow:0 14px 34px rgba(0,0,0,.28);max-width:90vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* footer */
+  footer.site{background:#141936;color:#a9b1d8;padding:clamp(2.4rem,5vw,3.6rem) 0 1.4rem;font-size:.9rem}
+  footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+  footer.site a{color:#a9b1d8}
+  footer.site a:hover{color:#fff}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+  .foot-logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.8rem}
+  .foot-bottom{margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8b93bd}
+
+  /* back to top */
+  #toTop{
+    position:fixed;right:18px;bottom:22px;z-index:150;
+    width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+    background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);display:none;place-items:center;
+    transition:transform .2s,box-shadow .2s;
+  }
+  #toTop.show{display:grid}
+  #toTop:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+  #toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  /* search input */
+  .searchbar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+  .searchbar input{
+    flex:1 1 240px;min-width:0;padding:.7rem 1.1rem;border-radius:999px;
+    border:1px solid var(--line);font-size:.92rem;color:var(--ink);background:#fff;
+  }
+  .searchbar input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,63,214,.12)}
+  .searchbar input::placeholder{color:#9aa1bd}
+  .empty-note{font-size:.9rem;color:var(--muted);padding:.6rem 0}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .g4{grid-template-columns:repeat(2,1fr)}
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .hero-inner{grid-template-columns:1fr;gap:2.4rem}
+    .hero-visual{order:-1}
+    .hero-badge{left:12px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    nav.main{display:none}
+    .nav-cta{display:none}
+    .burger{display:flex}
+    .stats-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    body{font-size:15.5px}
+    .g2,.g3,.g4{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr}
+    .split img{order:-1}
+    .film{flex-direction:row}
+    .film img{width:92px}
+    .hero-note{gap:1.2rem}
+    .foot-grid{grid-template-columns:1fr}
+    .hall-body .btn{width:100%;justify-content:center}
+    .section{padding:2.2rem 0}
+    .stats-grid{gap:1rem}
+  }
+  @media (max-width:420px){
+    .film{flex-direction:column}
+    .film img{width:100%;aspect-ratio:16/10}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto}
+    .card:hover,.hall:hover img{transform:none}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="叮咚影院首页">
+      <span class="logo-dot" aria-hidden="true">叮</span>
+      叮咚影院
+    </a>
+    <nav class="main" aria-label="主导航">
+      <ul>
+        <li><a href="#halls">影厅空间</a></li>
+        <li><a href="#films">正在热映</a></li>
+        <li><a href="#tech">技术实力</a></li>
+        <li><a href="#membership">会员服务</a></li>
+        <li><a href="#stories">影迷口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta btn" href="#booking">预约观影</a>
+    <button class="burger" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobileMenu" id="burger">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#halls">影厅空间</a></li>
+      <li><a href="#films">正在热映</a></li>
+      <li><a href="#tech">技术实力</a></li>
+      <li><a href="#membership">会员服务</a></li>
+      <li><a href="#stories">影迷口碑</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#booking">预约观影</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">沉浸式家庭影音体验</span>
+        <h1 id="heroTitle">一声叮咚，<em>好戏开场</em></h1>
+        <p class="lead">叮咚影院专注于把银幕的震撼搬进日常：从激光巨幕的细腻亮度，到全景声的环绕层次，再到可躺可坐的私享影厅，我们希望每一场放映，都是一次被打包好的小惊喜。城市再忙，也值得为一部好片停下两个小时。</p>
+        <div class="hero-tags">
+          <span>激光巨幕放映</span>
+          <span>全景环绕声</span>
+          <span>私享小厅</span>
+          <span>主题片单</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn" href="#booking">立即预约场次</a>
+          <a class="btn ghost light" href="#films" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">查看正在热映</a>
+        </div>
+        <div class="hero-note">
+          <div><strong>36</strong><span>城市场次覆盖</span></div>
+          <div><strong>128</strong><span>沉浸式影厅</span></div>
+          <div><strong>4.8</strong><span>影迷综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="叮咚影院激光巨幕影厅内景，暖色灯光与阶梯式座椅" width="1000" height="750" loading="eager">
+        </div>
+        <div class="hero-badge" aria-hidden="true">
+          <b>★ 4.8</b><span>影迷口碑推荐<i>来自 12,680 条观影评价</i></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <span><b>激光光源</b>高亮不刺眼</span>
+      <span><b>杜比全景声</b>上下左右皆有声</span>
+      <span><b>私享厅</b>可容纳 6&ndash;12 人</span>
+      <span><b>会员日</b>每月 8 日双倍积分</span>
+    </div>
+  </div>
+
+  <!-- 影厅空间 -->
+  <section class="section" id="halls" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影厅空间</span>
+        <h2 id="hallsTitle">不同的厅，装下不同的观影心情</h2>
+        <p>叮咚影院把影厅当作一件需要被认真打磨的作品。无论是情侣约会、朋友小聚，还是带家人看一部合家欢，我们都准备了对应的空间与声音方案，让座位的距离、灯光的明暗、声场的包围感都恰到好处。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card hall">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="叮咚影院全景声巨幕厅，超大银幕与环绕音响" width="800" height="500" loading="lazy">
+          <div class="hall-body">
+            <h3>全景声巨幕厅</h3>
+            <div class="hall-meta"><span>280 座</span><span>激光 4K</span><span>杜比全景声</span></div>
+            <p>超大银幕搭配顶部与侧翼声道，动作片里的爆炸与雨声从四面八方靠近。阶梯式布局保证每一排都有完整视野。</p>
+            <a class="btn ghost" href="#booking">查看场次</a>
+          </div>
+        </article>
+
+        <article class="card hall">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="叮咚影院私享小厅，沙发座椅与小圆桌布置" width="800" height="500" loading="lazy">
+          <div class="hall-body">
+            <h3>私享小厅</h3>
+            <div class="hall-meta"><span>6&ndash;12 人</span><span>可点播</span><span>沙发座</span></div>
+            <p>为小团体准备的独立空间，沙发软座与边几让观影更像一场客厅里的聚会，支持提前点播经典片单，也能自带歌单。</p>
+            <a class="btn ghost" href="#booking">查看场次</a>
+          </div>
+        </article>
+
+        <article class="card hall">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="叮咚影院艺术影厅，深色墙面与复古放映机" width="800" height="500" loading="lazy">
+          <div class="hall-body">
+            <h3>艺术影厅</h3>
+            <div class="hall-meta"><span>96 座</span><span>胶片质感</span><span>映后交流</span></div>
+            <p>偏暖的放映色温与克制的灯光，让文艺片与纪录片更有呼吸感。每周固定安排一场映后交流，把银幕外的话题继续聊下去。</p>
+            <a class="btn ghost" href="#booking">查看场次</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 正在热映 + 筛选 + 点赞收藏 -->
+  <section class="section" id="films" style="background:#eef1fb" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">正在热映</span>
+        <h2 id="filmsTitle">本周片单：从大银幕到小心情</h2>
+        <p>叮咚影院每周整理一份主题片单，按类型、心情与时长筛选，帮你快速决定今晚看什么。点击标签即可过滤，喜欢某部影片可以点亮「想看」，或加入收藏稍后查看。</p>
+      </div>
+
+      <div class="searchbar">
+        <label for="filmSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索影片</label>
+        <input id="filmSearch" type="search" placeholder="搜索片名、类型或关键词，例如「科幻」「公路」" autocomplete="off">
+        <button class="btn ghost" type="button" id="clearSearch">清空</button>
+      </div>
+
+      <div class="tabs" role="group" aria-label="影片标签筛选">
+        <button class="tab" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tab" type="button" data-filter="科幻" aria-pressed="false">科幻</button>
+        <button class="tab" type="button" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="tab" type="button" data-filter="动画" aria-pressed="false">动画</button>
+        <button class="tab" type="button" data-filter="纪录" aria-pressed="false">纪录</button>
+        <button class="tab" type="button" data-filter="公路" aria-pressed="false">公路</button>
+      </div>
+
+      <div class="grid g2" id="filmList">
+        <article class="film" data-tags="科幻 巨幕">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=400&q=70" alt="科幻电影《星轨之外》海报风格的深空星轨画面" width="400" height="533" loading="lazy">
+          <div>
+            <h3>星轨之外</h3>
+            <div class="tagline">科幻 · 巨幕推荐</div>
+            <p>一支深空探测小队在返航途中收到来自家乡的旧信号。影片用极简的对白与漫长的静默，讨论距离与思念的关系。全景声厅里的低频，会让人下意识屏住呼吸。</p>
+            <div class="tiny">时长 128 分钟 · 全景声巨幕厅</div>
+            <div class="engage">
+              <button class="chip like" type="button" aria-pressed="false">♡ 想看 <span class="count">326</span></button>
+              <button class="chip fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tags="剧情 艺术">
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=400&q=70" alt="剧情片《长夜微光》海报风格的城市夜景与孤独身影" width="400" height="533" loading="lazy">
+          <div>
+            <h3>长夜微光</h3>
+            <div class="tagline">剧情 · 艺术影厅</div>
+            <p>一位夜班编辑与一位代驾司机在城市里反复错过又重逢。导演把大部分镜头交给路灯和车窗，人物的情绪藏在沉默里。适合一个人来看，也适合两个人看完再走一段路。</p>
+            <div class="tiny">时长 106 分钟 · 艺术影厅</div>
+            <div class="engage">
+              <button class="chip like" type="button" aria-pressed="false">♡ 想看 <span class="count">214</span></button>
+              <button class="chip fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tags="动画 合家欢">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=400&q=70" alt="动画电影《云朵邮差》海报风格的彩色云层与纸飞机" width="400" height="533" loading="lazy">
+          <div>
+            <h3>云朵邮差</h3>
+            <div class="tagline">动画 · 亲子首选</div>
+            <p>会飞的邮差要把一封迟到的信送到云的另一端。画面色彩饱满，配乐轻快，是周末带孩子出门看片时不太容易出错的选择。私享小厅还准备了儿童坐垫。</p>
+            <div class="tiny">时长 92 分钟 · 私享小厅</div>
+            <div class="engage">
+              <button class="chip like" type="button" aria-pressed="false">♡ 想看 <span class="count">489</span></button>
+              <button class="chip fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tags="纪录 城市">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=400&q=70" alt="纪录电影《一座城的十二点》海报风格的雪夜城市街景" width="400" height="533" loading="lazy">
+          <div>
+            <h3>一座城的十二点</h3>
+            <div class="tagline">纪录 · 映后交流</div>
+            <p>镜头跟随十二位在午夜仍然工作的人，记录城市安静下来之后的另一套节奏。片长不长，但后劲很足。本片在艺术影厅安排映后交流，欢迎带着问题来。</p>
+            <div class="tiny">时长 84 分钟 · 艺术影厅</div>
+            <div class="engage">
+              <button class="chip like" type="button" aria-pressed="false">♡ 想看 <span class="count">167</span></button>
+              <button class="chip fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tags="公路 剧情">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=400&q=70" alt="公路电影《顺风向南》海报风格的山间公路与远方" width="400" height="533" loading="lazy">
+          <div>
+            <h3>顺风向南</h3>
+            <div class="tagline">公路 · 周末场</div>
+            <p>三个人、一辆旧车和一段没有明确终点的旅程。影片的笑点收敛，泪点克制，适合在工作日结束后给自己放个短假。片尾曲值得听完再起身。</p>
+            <div class="tiny">时长 114 分钟 · 全景声巨幕厅</div>
+            <div class="engage">
+              <button class="chip like" type="button" aria-pressed="false">♡ 想看 <span class="count">263</span></button>
+              <button class="chip fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tags="科幻 动画">
+          <img src="https://images.unsplash.com/photo-1516339901601-2e1b62dc0c45?auto=format&fit=crop&w=400&q=70" alt="动画科幻电影《机械萤火》海报风格的荧光与机械装置" width="400" height="533" loading="lazy">
+          <div>
+            <h3>机械萤火</h3>
+            <div class="tagline">科幻 · 动画 · 私享厅</div>
+            <p>在一座由机械维护的森林里，小小的维修机器人想学会像萤火虫一样发光。设定轻盈，画面精致，私享小厅的暖光环境让这部片更适合放松地看。</p>
+            <div class="tiny">时长 98 分钟 · 私享小厅</div>
+            <div class="engage">
+              <button class="chip like" type="button" aria-pressed="false">♡ 想看 <span class="count">352</span></button>
+              <button class="chip fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note hidden" id="emptyNote">没有找到匹配的影片，换个关键词或点击「全部」试试。</p>
+    </div>
+  </section>
+
+  <!-- 技术实力 -->
+  <section class="section" id="tech" aria-labelledby="techTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">技术实力</span>
+          <h2 id="techTitle">好画面与好声音，是沉浸感的底线</h2>
+          <p>叮咚影院在放映与还音系统上的投入，远比门头看起来要多。我们与设备服务商建立长期维护机制，每块银幕的亮度、每个声道的平衡度都有记录可查，确保不同门店、不同场次的体验尽量一致。</p>
+          <ul class="checklist">
+            <li>激光光源放映机，长时间放映亮度衰减更小，暗部细节更干净。</li>
+            <li>全景声还音系统，顶部声道与侧环绕协同，让声音有明确方向感。</li>
+            <li>银幕定期做增益与均匀度检测，避免边缘发灰影响观感。</li>
+            <li>座椅间距与排距按人体工学调整，长时间观影腿部压力更小。</li>
+            <li>厅内新风与静音空调联动，避免安静段落里的设备噪音。</li>
+          </ul>
+          <a class="btn" href="#booking">预约一次体验场</a>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=900&q=70" alt="叮咚影院放映机房内的激光放映设备与控制台" width="900" height="720" loading="lazy">
+        </div>
+      </div>
+
+      <div class="stats" style="margin-top:clamp(2rem,5vw,3.4rem)">
+        <div class="stats-grid">
+          <div><strong>128</strong><span>沉浸式影厅</span></div>
+          <div><strong>36</strong><span>覆盖城市</span></div>
+          <div><strong>98.6%</strong><span>设备稳定运行率</span></div>
+          <div><strong>12,680</strong><span>累计影迷评价</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 会员服务 -->
+  <section class="section" id="membership" style="background:#eef1fb" aria-labelledby="memberTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">会员服务</span>
+        <h2 id="memberTitle">把常来看电影的人，认真对待</h2>
+        <p>叮咚影院的会员体系围绕「省心」两个字设计：选座、退改、积分、生日礼遇尽量简化流程，减少在柜台前的等待。会员还可以优先报名映后交流与主题片单活动。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon-badge">01</div>
+          <h3>会员日双倍积分</h3>
+          <p>每月 8 日观影与消费双倍积分，积分可兑换观影券、爆米花套餐或主题周边。积分有效期延长至 24 个月，不必为了清零匆忙兑换。</p>
+        </article>
+        <article class="card accent">
+          <div class="icon-badge">02</div>
+          <h3>灵活退改签</h3>
+          <p>开场前 2 小时可自助改签同一影片的其他场次；遇临时加班或天气变化，会员每年享有 3 次免责退票额度，减少「买了票去不了」的尴尬。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">03</div>
+          <h3>生日月专属礼遇</h3>
+          <p>生日当月可领取一份双人观影券与定制片单推荐，私享小厅预订享受优先排期。我们希望生日这天，你有一个安静又明亮的地方可去。</p>
+        </article>
+      </div>
+
+      <div class="grid g2" style="margin-top:1.25rem">
+        <article class="card">
+          <h3>主题片单订阅</h3>
+          <p>订阅你感兴趣的主题，例如「适合下雨天」「两小时以内」「改编自小说」，每期片单更新时会收到提醒。片单由选片小组整理，会附上一句为什么推荐。</p>
+        </article>
+        <article class="card">
+          <h3>团体与包场服务</h3>
+          <p>朋友聚会、生日包场、小型看片会都可以预约私享小厅，支持自带片源审核与茶歇布置。10 人以上团体可申请专属接待与独立通道，流程提前确认。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影迷口碑 -->
+  <section class="section" id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影迷口碑</span>
+        <h2 id="storiesTitle">他们为什么愿意常来叮咚影院</h2>
+        <p>我们把影迷的反馈当成片单之外的另一种内容。以下评价来自真实观影场景的整理，涉及座位体验、声音表现与服务细节，也包含一些我们正在改进的地方。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <h3>「声音有方向，打斗戏不糊」</h3>
+          <p>全景声巨幕厅的低频干净，不会一股脑糊在一起。看科幻片时能听出飞行器从左后方掠过去，这种细节很加分。唯一希望是热门场次能再多开几场。</p>
+          <div class="engage">
+            <button class="chip like" type="button" aria-pressed="false">♡ 有用 <span class="count">86</span></button>
+            <button class="chip fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="chip copy" type="button" data-copy="叮咚影院全景声巨幕厅声音细节表现不错">复制链接</button>
+          </div>
+        </article>
+        <article class="card accent">
+          <h3>「私享厅适合带爸妈来」</h3>
+          <p>爸妈不太习惯人多的厅，私享小厅的沙发座和柔和灯光让他们放松很多。工作人员会提前问要不要调低音量，这点很贴心。建议在预约页写清楚可点播的片单范围。</p>
+          <div class="engage">
+            <button class="chip like" type="button" aria-pressed="false">♡ 有用 <span class="count">142</span></button>
+            <button class="chip fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="chip copy" type="button" data-copy="叮咚影院私享小厅适合家庭观影">复制链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>「映后交流让片子更完整」</h3>
+          <p>艺术影厅的映后交流时间不长，但主持人的提问很克制，不会把观点强加给观众。看完纪录片再听主创聊几句，回去路上还在想片中的那些人。</p>
+          <div class="engage">
+            <button class="chip like" type="button" aria-pressed="false">♡ 有用 <span class="count">73</span></button>
+            <button class="chip fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="chip copy" type="button" data-copy="叮咚影院艺术影厅映后交流体验">复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="grid g3" style="margin-top:1.25rem">
+        <article class="card">
+          <h3>会员积分与兑换</h3>
+          <p>积分兑换的周边做工比预期好，兑换流程也简单。希望兑换区能标注清楚库存，避免点进去发现已经兑完，来回切换有点影响心情。</p>
+        </article>
+        <article class="card">
+          <h3>周末亲子场</h3>
+          <p>儿童坐垫和低音量场次安排得很实用，孩子坐得住，家长也轻松。建议映前提示可以再明显一些，比如在检票口放个小立牌。</p>
+        </article>
+        <article class="card">
+          <h3>交通与到场体验</h3>
+          <p>多数门店离地铁不远，晚场结束后还有夜班公交。取票机偶尔排队，如果能把自助取票和检票口动线再分开，进场会更顺畅。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 预约 -->
+  <section class="section" id="booking" style="background:linear-gradient(140deg,#1b2140,#2b3376);color:#e6e9ff" aria-labelledby="bookingTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.14);color:#dfe3ff">预约观影</span>
+          <h2 id="bookingTitle" style="color:#fff">今晚想看的片，提前留个座</h2>
+          <p style="color:#c3c9ef">在叮咚影院，预约一次观影很简单：选门店、选影厅、选场次，剩下的交给现场。会员可提前 7 天锁定座位，散场后积分自动到账。若临时有事，开场前可自助改签。</p>
+          <ul class="checklist" style="margin-bottom:1.4rem">
+            <li style="color:#d3d8f7">支持全景声巨幕厅、私享小厅、艺术影厅在线选座</li>
+            <li style="color:#d3d8f7">会员每月 8 日双倍积分，生日月领取专属观影券</li>
+            <li style="color:#d3d8f7">10 人以上团体可申请包场与茶歇服务</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn light" href="#films">先挑一部片</a>
+            <a class="btn ghost light" href="#faq" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">查看常见问题</a>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&w=900&q=70" alt="叮咚影院检票口与暖色灯带，观众陆续入场" width="900" height="720" loading="lazy" style="border:1px solid rgba(255,255,255,.18);box-shadow:0 26px 60px rgba(5,8,25,.5)">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap" style="max-width:900px">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于叮咚影院，你可能想问</h2>
+        <p>以下问题根据到店咨询与线上留言整理，覆盖购票、退改、影厅选择与会员权益。若还有未解答的疑问，欢迎在门店服务台或线上客服继续询问。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何选择合适的影厅？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>想看视效大片优先选择全景声巨幕厅；家庭或小团体聚会推荐私享小厅，可点播与自带歌单；偏文艺、纪录片或希望参与映后交流，艺术影厅更合适。选座页会标注每个厅的座位数与声音配置。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">开场后还能入场吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>为保证其他观众体验，开场后 15 分钟内可凭票入场，工作人员会引导从侧边通道就座。超过 15 分钟建议改签后续场次，会员可使用免责退票额度或自助改签。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">会员积分怎么获得和使用？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>购票与卖品消费均可累计积分，每月 8 日双倍。积分可在会员中心兑换观影券、套餐与主题周边，有效期为 24 个月。兑换前请留意库存提示，若已兑完可等待补货。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">私享小厅可以自带片源吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。请在预约时提交片源信息，工作人员会协助确认版权与放映格式，建议提前 48 小时沟通。现场提供基础音视频调试，如需特殊设备接入请提前说明。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">团体包场有哪些服务？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>10 人以上可申请团体接待，包括独立通道、专属接待与茶歇布置。生日包场可协助布置简单装饰，看片会可预约映后交流场地。具体方案与价格以门店确认为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">带孩子观影有特别安排吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>周末设有亲子场，音量经过适度调整，私享小厅提供儿童坐垫。建议选择动画或合家欢片单，并提前到场让孩子熟悉环境。影厅内请照看好随行儿童，避免走动影响他人。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="logo-dot" aria-hidden="true">叮</span>叮咚影院</div>
+        <p style="color:#a9b1d8">一声叮咚，好戏开场。叮咚影院专注沉浸式观影与私享影音体验，用激光巨幕、全景声与贴心服务，把每一次观影变成值得期待的小惊喜。</p>
+        <p style="color:#8b93bd;font-size:.82rem">营业时间：每日 10:00&ndash;次日 01:30<br>客服热线：400-800-2026</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#halls">影厅空间</a></li>
+          <li><a href="#films">正在热映</a></li>
+          <li><a href="#tech">技术实力</a></li>
+          <li><a href="#membership">会员服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影服务</h4>
+        <ul>
+          <li><a href="#booking">在线预约</a></li>
+          <li><a href="#stories">影迷口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#booking">团体包场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注我们</h4>
+        <ul>
+          <li><a href="#top">主题片单订阅</a></li>
+          <li><a href="#top">会员日提醒</a></li>
+          <li><a href="#top">映后交流报名</a></li>
+          <li><a href="#top">门店合作咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 叮咚影院 版权所有 · 沉浸式观影与私享影音体验</span>
+      <span>本页内容为品牌展示用途 · 场次与活动以门店实际公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  if(burger && mobileMenu){
+    burger.addEventListener('click', function(){
+      var open = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-expanded', String(!open));
+      burger.setAttribute('aria-label', open ? '展开导航菜单' : '收起导航菜单');
+      mobileMenu.classList.toggle('open', !open);
+    });
+    mobileMenu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        burger.setAttribute('aria-expanded','false');
+        burger.setAttribute('aria-label','展开导航菜单');
+        mobileMenu.classList.remove('open');
+      });
+    });
+  }
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- film search + tag filter ---------- */
+  var films = Array.prototype.slice.call(document.querySelectorAll('#filmList .film'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var searchInput = document.getElementById('filmSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    films.forEach(function(film){
+      var tags = (film.getAttribute('data-tags') || '') + ' ' + film.textContent;
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var matchText = q === '' || tags.toLowerCase().indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      film.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    if(emptyNote) emptyNote.classList.toggle('hidden', visible !== 0);
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-pressed','false'); });
+      tab.setAttribute('aria-pressed','true');
+      currentFilter = tab.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  var clearBtn = document.getElementById('clearSearch');
+  if(clearBtn){
+    clearBtn.addEventListener('click', function(){
+      if(searchInput) searchInput.value = '';
+      currentFilter = 'all';
+      tabs.forEach(function(t){
+        t.setAttribute('aria-pressed', t.getAttribute('data-filter') === 'all' ? 'true' : 'false');
+      });
+      applyFilter();
+      if(searchInput) searchInput.focus();
+    });
+  }
+
+  /* ---------- like / fav / copy ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = countEl ? parseInt(countEl.textContent,10) || 0 : 0;
+      if(pressed){
+        btn.classList.remove('on');
+        btn.setAttribute('aria-pressed','false');
+        if(countEl) countEl.textContent = String(Math.max(0, n - 1));
+        btn.innerHTML = btn.innerHTML.replace('♥','♡');
+        showToast('已取消想看');
+      }else{
+        btn.classList.add('on');
+        btn.setAttribute('aria-pressed','true');
+        if(countEl) countEl.textContent = String(n + 1);
+        btn.innerHTML = btn.innerHTML.replace('♡','♥');
+        showToast('已加入想看，开场前会提醒你');
+      }
+      return;
+    }
+
+    if(btn.classList.contains('fav')){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!on));
+      btn.classList.toggle('saved', !on);
+      btn.innerHTML = btn.innerHTML.replace(on ? '★' : '☆', on ? '☆' : '★');
+      showToast(on ? '已取消收藏' : '已收藏，可在会员中心查看');
+      return;
+    }
+
+    if(btn.classList.contains('copy')){
+      var text = btn.getAttribute('data-copy') || '叮咚影院 · 一声叮咚，好戏开场';
+      var done = function(){ showToast('链接已复制，快分享给同看的人'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ showToast('复制失败，请手动分享'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly','');
+        ta.style.position = 'absolute';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(err){ showToast('复制失败，请手动分享'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          var oq = other.querySelector('.faq-q');
+          var oa = other.querySelector('.faq-a');
+          if(oq) oq.setAttribute('aria-expanded','false');
+          if(oa) oa.style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(!toTop) return;
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* ---------- section anchor focus for accessibility ---------- */
+  document.querySelectorAll('a[href^="#"]').forEach(function(link){
+    link.addEventListener('click', function(){
+      var id = link.getAttribute('href');
+      if(id && id.length > 1){
+        var target = document.querySelector(id);
+        if(target && target.tagName === 'SECTION'){
+          target.setAttribute('tabindex','-1');
+          setTimeout(function(){ target.focus({preventScroll:true}); }, 360);
+        }
+      }
+    });
+  });
+})();
+</script>
+</body>
+              </html>
