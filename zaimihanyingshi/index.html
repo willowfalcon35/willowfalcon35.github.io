@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>米唅影视_米唅影视在线观影_米唅影视影视资讯</title>
+<meta name="description" content="米唅影视是一个专注影视内容聚合与推荐的中文影视品牌，提供米唅影视在线观影入口、热门剧集资讯、影片解析与观影指南，为影视爱好者打造清晰的影视内容导航。">
+<meta name="keywords" content="米唅影视,米唅影视在线观影,米唅影视影视资讯,影视推荐,剧集解析">
+<link rel="canonical" href="https://www.mihanyingshi.example/">
+<meta property="og:title" content="米唅影视_米唅影视在线观影_米唅影视影视资讯">
+<meta property="og:description" content="米唅影视专注影视内容聚合与推荐，提供在线观影入口、剧集资讯与影片解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b4fd8;
+  --brand-dark:#26317a;
+  --brand-soft:#eef0ff;
+  --accent:#e0553d;
+  --accent-soft:#fdeeea;
+  --ink:#1c2033;
+  --ink-2:#4a5169;
+  --ink-3:#7a8199;
+  --line:#e2e5ef;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(38,49,122,.10);
+  --shadow-sm:0 2px 10px rgba(38,49,122,.07);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:10px 16px;border-radius:8px;z-index:999}
+
+/* header */
+header.site{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.22rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#7c8cff);display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;box-shadow:var(--shadow-sm)}
+nav.main ul{display:flex;gap:4px;align-items:center}
+nav.main a{padding:8px 13px;border-radius:9px;font-size:.94rem;color:var(--ink-2);font-weight:500;transition:.2s}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+nav.main a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav-tools{display:flex;align-items:center;gap:8px}
+.search-box{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:0 4px 0 12px;transition:.2s}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,79,216,.12)}
+.search-box input{border:0;background:transparent;padding:8px 6px;font-size:.9rem;width:150px;color:var(--ink);outline:none}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:7px;padding:6px 12px;font-size:.85rem;cursor:pointer;transition:.2s}
+.search-box button:hover{background:var(--brand-dark)}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:9px;width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.burger span{display:block;width:19px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{background:radial-gradient(1100px 420px at 82% -10%,#dfe3ff 0%,transparent 60%),linear-gradient(160deg,#f3f5ff 0%,#fbfbff 60%,#f7f8fc 100%);padding:64px 0 56px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--brand-dark);font-size:.82rem;font-weight:600;padding:6px 14px;border-radius:99px;box-shadow:var(--shadow-sm);margin-bottom:18px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block}
+h1{font-size:2.55rem;line-height:1.25;letter-spacing:-.5px;color:var(--brand-dark);margin-bottom:18px}
+h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:560px;margin-bottom:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:11px;font-weight:600;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:.22s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(59,79,216,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hero-stats{display:flex;gap:34px;flex-wrap:wrap;padding-top:6px}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.84rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual .frame{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;background:#fff}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-tag{position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:12px;padding:10px 16px;box-shadow:var(--shadow);font-size:.85rem;font-weight:600;color:var(--brand-dark);display:flex;align-items:center;gap:9px}
+.hero-tag b{color:var(--accent)}
+
+/* section base */
+section{padding:66px 0}
+.sec-head{max-width:720px;margin-bottom:38px}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.83rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:10px}
+h2{font-size:1.9rem;color:var(--brand-dark);letter-spacing:-.3px;line-height:1.3;margin-bottom:12px}
+.sec-head p{color:var(--ink-2);font-size:.98rem}
+h3{font-size:1.16rem;color:var(--brand-dark);margin-bottom:10px;line-height:1.4}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:28px}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:8px 18px;border-radius:99px;font-size:.89rem;cursor:pointer;transition:.2s;font-weight:500}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(59,79,216,.24)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--card);border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#ccd2ea}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .45s}
+.card:hover .thumb img{transform:scale(1.045)}
+.badge{position:absolute;top:12px;left:12px;background:rgba(28,32,51,.82);color:#fff;font-size:.75rem;padding:4px 11px;border-radius:99px;font-weight:600;backdrop-filter:blur(4px)}
+.badge.hot{background:rgba(224,85,61,.92)}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.card .body .meta{font-size:.79rem;color:var(--ink-3);margin-bottom:8px;display:flex;gap:10px;flex-wrap:wrap}
+.card p{font-size:.9rem;color:var(--ink-2);margin-bottom:16px}
+.card .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:13px}
+.card .foot .tag{font-size:.78rem;color:var(--brand);background:var(--brand-soft);padding:3px 10px;border-radius:6px;font-weight:600}
+.icon-btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 10px;font-size:.8rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:.2s}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split .img-wrap{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:5px solid #fff}
+.split .img-wrap img{aspect-ratio:5/4;object-fit:cover}
+.split p{color:var(--ink-2);margin-bottom:14px;font-size:.97rem}
+.fact-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 16px;transition:.2s}
+.fact:hover{border-color:#ccd2ea;box-shadow:var(--shadow-sm)}
+.fact b{display:block;font-size:1.28rem;color:var(--brand);line-height:1.3}
+.fact span{font-size:.83rem;color:var(--ink-3)}
+
+/* articles */
+.article-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px 22px;transition:.25s;display:flex;flex-direction:column}
+.article:hover{box-shadow:var(--shadow);border-color:#ccd2ea;transform:translateY(-3px)}
+.article .date{font-size:.8rem;color:var(--ink-3);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.article .date::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.article p{color:var(--ink-2);font-size:.93rem;margin-bottom:16px}
+.readmore{margin-top:auto;font-size:.87rem;font-weight:600;color:var(--brand);display:inline-flex;align-items:center;gap:6px;cursor:pointer;background:none;border:0;padding:0;font-family:inherit}
+.readmore:hover{color:var(--brand-dark)}
+.readmore::after{content:"→";transition:transform .2s}
+.readmore:hover::after{transform:translateX(4px)}
+
+/* FAQ */
+.faq-list{display:grid;gap:12px;max-width:860px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.2s}
+.faq.open{border-color:var(--brand);box-shadow:var(--shadow-sm)}
+.faq button.q{width:100%;text-align:left;background:none;border:0;padding:18px 22px;font-size:1rem;font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;font-family:inherit}
+.faq button.q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq .plus{width:22px;height:22px;flex:none;position:relative;transition:.25s}
+.faq .plus::before,.faq .plus::after{content:"";position:absolute;background:var(--brand);border-radius:2px;left:50%;top:50%}
+.faq .plus::before{width:12px;height:2px;transform:translate(-50%,-50%)}
+.faq .plus::after{width:2px;height:12px;transform:translate(-50%,-50%);transition:.25s}
+.faq.open .plus::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+.faq .a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq .a p{padding:0 22px 20px;color:var(--ink-2);font-size:.93rem}
+
+/* newsletter / cta */
+.cta{background:linear-gradient(135deg,#2b3aa8 0%,#3b4fd8 52%,#5f72ef 100%);color:#fff;border-radius:20px;padding:50px 44px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;box-shadow:0 18px 44px rgba(43,58,168,.30)}
+.cta h2{color:#fff;margin-bottom:10px}
+.cta p{color:#dfe3ff;font-size:.96rem}
+.cta form{display:flex;gap:10px;flex-wrap:wrap}
+.cta input{flex:1;min-width:180px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff;padding:13px 16px;border-radius:10px;font-size:.94rem;outline:none;font-family:inherit}
+.cta input::placeholder{color:#c3caf5}
+.cta input:focus{border-color:#fff;background:rgba(255,255,255,.2)}
+.cta button{background:#fff;color:var(--brand-dark);border:0;padding:13px 24px;border-radius:10px;font-weight:700;cursor:pointer;font-size:.94rem;transition:.2s;font-family:inherit}
+.cta button:hover{background:var(--accent);color:#fff}
+.form-msg{font-size:.85rem;margin-top:10px;color:#ffe9b8;min-height:1.2em}
+
+/* footer */
+footer.site{background:#161a2c;color:#a8b0c8;padding:56px 0 26px;margin-top:70px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px;margin-bottom:38px}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:14px;font-weight:700}
+footer.site .logo{color:#fff;margin-bottom:14px}
+footer.site .logo .mark{box-shadow:none}
+footer.site p{font-size:.87rem;line-height:1.8;color:#8b93ad}
+footer.site ul{display:grid;gap:9px}
+footer.site ul a{font-size:.87rem;color:#a8b0c8;transition:.2s}
+footer.site ul a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #2a3049;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem;color:#767e99}
+.foot-bottom .tags{display:flex;gap:12px;flex-wrap:wrap}
+.foot-bottom .tags a:hover{color:#fff}
+
+/* toast */
+#toast{position:fixed;left:50%;bottom:36px;transform:translate(-50%,120%);background:#1c2033;color:#fff;padding:12px 24px;border-radius:10px;font-size:.9rem;z-index:999;box-shadow:0 12px 30px rgba(0,0,0,.3);transition:transform .3s;pointer-events:none;max-width:90vw;text-align:center}
+#toast.show{transform:translate(-50%,0)}
+
+/* back to top */
+#top{position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;box-shadow:0 8px 22px rgba(59,79,216,.38);opacity:0;visibility:hidden;transform:translateY(12px);transition:.28s;z-index:90}
+#top.show{opacity:1;visibility:visible;transform:translateY(0)}
+#top:hover{background:var(--brand-dark)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(22,26,44,.55);display:none;place-items:center;z-index:500;padding:20px}
+.modal.show{display:grid}
+.modal-card{background:#fff;border-radius:16px;max-width:440px;width:100%;padding:30px 28px;box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative}
+.modal-card h3{margin-bottom:10px}
+.modal-card p{color:var(--ink-2);font-size:.92rem;margin-bottom:18px}
+.modal-card input,.modal-card textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:11px 13px;font-size:.93rem;font-family:inherit;margin-bottom:12px;outline:none;resize:vertical}
+.modal-card input:focus,.modal-card textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,79,216,.12)}
+.modal-close{position:absolute;top:14px;right:16px;border:0;background:var(--bg);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;color:var(--ink-2)}
+.modal-close:hover{background:var(--brand-soft);color:var(--brand)}
+
+/* responsive */
+@media (max-width:1024px){
+  h1{font-size:2.1rem}
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:30px}
+  .cta{grid-template-columns:1fr;padding:40px 30px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:120px}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  nav.main{position:absolute;top:66px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:12px 20px 18px}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:2px}
+  nav.main a{display:block;padding:11px 14px}
+  .nav-tools .search-box{display:none}
+  .hero{padding:44px 0 42px}
+  h1{font-size:1.78rem}
+  h2{font-size:1.5rem}
+  .hero-stats{gap:24px}
+  .grid-cards{grid-template-columns:1fr}
+  .article-grid{grid-template-columns:1fr}
+  section{padding:48px 0}
+  .fact-list{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr;gap:26px}
+  .hero-tag{left:10px;bottom:10px;font-size:.78rem;padding:8px 12px}
+  .sec-head{margin-bottom:28px}
+  .article{padding:22px 20px}
+}
+@media (max-width:400px){
+  .fact-list{grid-template-columns:1fr}
+  .btn{padding:11px 18px;font-size:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a href="#top-hero" class="logo" aria-label="米唅影视 首页">
+      <span class="mark" aria-hidden="true">米</span>米唅影视
+    </a>
+    <nav class="main" id="navMain" aria-label="主导航">
+      <ul>
+        <li><a href="#featured">精选推荐</a></li>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#insight">影视资讯</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系订阅</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="navSearch" placeholder="搜索影视内容" aria-label="站内搜索影视内容">
+        <button type="button" id="navSearchBtn">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navMain">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top-hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow"><i aria-hidden="true"></i>米唅影视 · 影视内容聚合与推荐平台</span>
+      <h1>在<em>米唅影视</em>，找到值得一看的好作品</h1>
+      <p class="lead">米唅影视扎根中文影视内容领域，围绕剧集、电影与纪录片做聚合与推荐。我们把类型、口碑、看点与适合人群整理清楚，让每一次打开米唅影视的页面，都更接近你想看的那部作品。</p>
+      <div class="hero-actions">
+        <a href="#featured" class="btn btn-primary">浏览本期精选 →</a>
+        <a href="#guide" class="btn btn-ghost">查看观影指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>2,400+</b><span>收录影视条目</span></div>
+        <div><b>86%</b><span>内容标签完整率</span></div>
+        <div><b>每日</b><span>更新的资讯栏目</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="frame">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="米唅影视观影场景：影院大银幕与观众席的暖色灯光" width="900" height="675" loading="eager">
+      </div>
+      <div class="hero-tag"><b>本周</b> 米唅影视热度榜已更新</div>
+    </div>
+  </div>
+</section>
+
+<section id="featured">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">Featured Picks</span>
+      <h2>米唅影视本期精选内容</h2>
+      <p>从叙事结构、演员表现到镜头语言，米唅影视编辑组按主题把值得关注的影视作品整理成便于浏览的条目。你可以按标签筛选，也可以使用点赞与收藏记录自己的观影清单。</p>
+    </div>
+
+    <div class="filters" id="filters" role="group" aria-label="按类型筛选影视内容">
+      <button class="chip active" data-filter="all" type="button">全部</button>
+      <button class="chip" data-filter="剧集" type="button">剧集</button>
+      <button class="chip" data-filter="电影" type="button">电影</button>
+      <button class="chip" data-filter="纪录片" type="button">纪录片</button>
+      <button class="chip" data-filter="动画" type="button">动画</button>
+    </div>
+
+    <div class="grid-cards" id="cardGrid">
+
+      <article class="card" data-type="剧集" data-name="长巷灯火 年代剧集">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&w=700&q=70" alt="米唅影视推荐剧集《长巷灯火》的老城街巷氛围画面" width="700" height="438" loading="lazy">
+          <span class="badge hot">热播</span>
+        </div>
+        <div class="body">
+          <div class="meta"><span>剧集</span><span>年代 / 群像</span><span>32 集</span></div>
+          <h3>长巷灯火</h3>
+          <p>以一条老城的巷子为轴，讲述三代人在时代更替里守住手艺与体面的故事。米唅影视认为它的长处在于群像分配均匀，几乎没有多余的角色。</p>
+          <div class="foot">
+            <span class="tag">叙事扎实</span>
+            <button class="icon-btn like-btn" type="button" data-count="128" aria-pressed="false">♡ 喜欢 <b>128</b></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="电影" data-name="雾港归途 悬疑电影">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="米唅影视推荐电影《雾港归途》的海雾港口取景画面" width="700" height="438" loading="lazy">
+          <span class="badge">新片</span>
+        </div>
+        <div class="body">
+          <div class="meta"><span>电影</span><span>悬疑 / 剧情</span><span>118 分钟</span></div>
+          <h3>雾港归途</h3>
+          <p>一部把悬念放在人物关系里的作品，答案不在最后十分钟，而在每一次对话的停顿中。米唅影视建议耐心看完前二十分钟的铺陈。</p>
+          <div class="foot">
+            <span class="tag">结构精巧</span>
+            <button class="icon-btn like-btn" type="button" data-count="96" aria-pressed="false">♡ 喜欢 <b>96</b></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="纪录片" data-name="山海手记 人文纪录片">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="米唅影视推荐纪录片《山海手记》的户外山海取景画面" width="700" height="438" loading="lazy">
+          <span class="badge">口碑</span>
+        </div>
+        <div class="body">
+          <div class="meta"><span>纪录片</span><span>人文 / 自然</span><span>6 集</span></div>
+          <h3>山海手记</h3>
+          <p>跟随拍摄团队走进沿海与内陆的普通生活，镜头克制而细腻。米唅影视把它列为适合全家一起观看的纪录片，节奏舒缓，信息密度高。</p>
+          <div class="foot">
+            <span class="tag">画面优美</span>
+            <button class="icon-btn like-btn" type="button" data-count="141" aria-pressed="false">♡ 喜欢 <b>141</b></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="动画" data-name="星尘邮局 动画电影">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=700&q=70" alt="米唅影视推荐动画《星尘邮局》的星空与色彩插画画面" width="700" height="438" loading="lazy">
+          <span class="badge">亲子</span>
+        </div>
+        <div class="body">
+          <div class="meta"><span>动画</span><span>奇幻 / 成长</span><span>102 分钟</span></div>
+          <h3>星尘邮局</h3>
+          <p>用一封寄不出去的信串起整个故事，画风明亮，情感表达清晰。米唅影视发现它在小朋友与成年观众之间找到了不错的平衡点。</p>
+          <div class="foot">
+            <span class="tag">适合家庭</span>
+            <button class="icon-btn like-btn" type="button" data-count="87" aria-pressed="false">♡ 喜欢 <b>87</b></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="剧集" data-name="城市来信 都市剧集">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="米唅影视推荐剧集《城市来信》的夜晚城市灯光画面" width="700" height="438" loading="lazy">
+          <span class="badge">连载</span>
+        </div>
+        <div class="body">
+          <div class="meta"><span>剧集</span><span>都市 / 情感</span><span>24 集</span></div>
+          <h3>城市来信</h3>
+          <p>以书信作为叙事线索，把几位陌生人的生活慢慢交叠在一起。米唅影视注意到它的配乐与留白处理相当克制，适合喜欢慢节奏的观众。</p>
+          <div class="foot">
+            <span class="tag">慢节奏</span>
+            <button class="icon-btn like-btn" type="button" data-count="73" aria-pressed="false">♡ 喜欢 <b>73</b></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="电影" data-name="无声放映 剧情电影">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="米唅影视推荐电影《无声放映》的老放映机与胶片画面" width="700" height="438" loading="lazy">
+          <span class="badge">影展</span>
+        </div>
+        <div class="body">
+          <div class="meta"><span>电影</span><span>剧情 / 文艺</span><span>109 分钟</span></div>
+          <h3>无声放映</h3>
+          <p>一家老影院面临关停，放映员决定用最后一周放完自己想放的片子。米唅影视认为这部作品献给所有在黑暗里看过光的人。</p>
+          <div class="foot">
+            <span class="tag">情感真挚</span>
+            <button class="icon-btn like-btn" type="button" data-count="112" aria-pressed="false">♡ 喜欢 <b>112</b></button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p id="emptyTip" style="display:none;color:var(--ink-3);margin-top:22px;font-size:.92rem;">没有找到匹配的影视内容，换个类型试试。</p>
+  </div>
+</section>
+
+<section id="about" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="container split">
+    <div class="img-wrap">
+      <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="米唅影视内容编辑工作场景：整理影视片单与观影笔记" width="900" height="720" loading="lazy">
+    </div>
+    <div>
+      <span class="kicker" style="color:var(--accent);font-weight:700;font-size:.83rem;letter-spacing:2px;">About Mihanyingshi</span>
+      <h2>米唅影视是一个怎样的影视品牌</h2>
+      <p>米唅影视从建立之初就给自己定了一个朴素的定位：不做嘈杂的信息堆叠，而是把值得看的影视内容整理成清晰的条目。我们希望用户来到米唅影视时，不必在零散的信息里反复试错。</p>
+      <p>围绕影视内容聚合与推荐，米唅影视逐步形成了三条主线：一是剧集与电影的主题片单，二是影片解析类的深度文字，三是围绕行业动态的资讯整理。三条主线互相补充，让米唅影视的页面既能快速浏览，也能深入阅读。</p>
+      <p>在内容标注上，米唅影视坚持对类型、时长、适合人群做逐条标注，方便观众快速判断是否符合自己的观影习惯。这也是米唅影视在众多影视内容页面中被反复访问的原因。</p>
+      <div class="fact-list">
+        <div class="fact"><b>2,400+</b><span>收录影视条目</span></div>
+        <div class="fact"><b>7 大类</b><span>内容主题分类</span></div>
+        <div class="fact"><b>每周 3 期</b><span>影视资讯更新</span></div>
+        <div class="fact"><b>4.8 / 5</b><span>读者内容满意度</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="insight">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">Insight &amp; News</span>
+      <h2>米唅影视资讯与影片解析</h2>
+      <p>米唅影视的资讯栏目关注影视内容本身的变化：叙事方式、类型融合、制作趋势与观众反馈。以下四篇为近期文章摘要，点击可展开完整阅读。</p>
+    </div>
+
+    <div class="article-grid">
+
+      <article class="article">
+        <div class="date">2026-11-28 · 类型观察</div>
+        <h3>短剧集为什么越来越受欢迎</h3>
+        <p>近两年，12 集以内的短剧集在观众中获得了更多讨论。米唅影视在整理片单时注意到，短剧集的优势并不只是“短”，而是叙事密度更高、单集钩子更明确……</p>
+        <button class="readmore" type="button" data-open-article>展开阅读</button>
+        <p class="full-text" hidden style="margin-top:12px;">对观众而言，短剧集降低了开始观看的心理成本，也让评价更集中。米唅影视建议在挑选短剧集时，优先看前两集的信息铺垫是否充分，这通常能判断整部作品的叙事是否从容。制片层面，短剧集也让创作团队能在有限预算内把精力放在核心人物上。</p>
+      </article>
+
+      <article class="article">
+        <div class="date">2026-11-21 · 叙事解析</div>
+        <h3>悬疑片的“答案前置”结构</h3>
+        <p>越来越多悬疑作品选择在开篇就把关键信息交给观众，转而把悬念放在人物动机上。米唅影视认为这种结构对表演的要求更高……</p>
+        <button class="readmore" type="button" data-open-article>展开阅读</button>
+        <p class="full-text" hidden style="margin-top:12px;">当答案提前给出，观众的注意力会转向角色为什么这么做，这让演员的细微表情成为叙事的一部分。米唅影视在整理这类作品时，会把“信息给得早不早、给得准不准”列为评价维度之一。对编剧而言，这是一条更难但更耐看的路径。</p>
+      </article>
+
+      <article class="article">
+        <div class="date">2026-11-14 · 行业动态</div>
+        <h3>纪录片的“生活流”转向</h3>
+        <p>一批纪录片减少了宏大的旁白解说，转而用更长的镜头记录日常生活。米唅影视观察到，这种处理让观众的代入感明显增强……</p>
+        <button class="readmore" type="button" data-open-article>展开阅读</button>
+        <p class="full-text" hidden style="margin-top:12px;">“生活流”并不意味着没有结构。米唅影视发现，成熟的纪录片会在剪辑节奏上做精细安排，用季节、天气或重复动作作为段落标识。观众感受到的松弛，其实来自背后扎实的素材筛选与声音设计。</p>
+      </article>
+
+      <article class="article">
+        <div class="date">2026-11-05 · 观影建议</div>
+        <h3>如何为自己排一份年度片单</h3>
+        <p>片单不是越多越好，关键是和自己的时间与兴趣匹配。米唅影视编辑部常用“三三制”来安排：三部轻松、三部烧脑、三部补课经典……</p>
+        <button class="readmore" type="button" data-open-article>展开阅读</button>
+        <p class="full-text" hidden style="margin-top:12px;">“轻松”用于碎片时间，“烧脑”放在完整空闲的晚上，“补课经典”可以按月推进。米唅影视建议在米唅影视的片单页上做完收藏后，隔两周再回看一次，往往能筛掉一时冲动的选择。片单的意义是帮你少犹豫，而不是增加压力。</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">Viewing Guide</span>
+      <h2>米唅影视观影指南</h2>
+      <p>不同场景适合不同类型的影视内容。米唅影视按照常见的观影场景整理了一份简单指南，帮助你更快找到合适的选择。</p>
+    </div>
+    <div class="grid-cards">
+      <div class="card" style="padding:24px 24px 22px;">
+        <h3>独自观影 · 适合沉浸</h3>
+        <p style="margin-top:8px;">推荐节奏完整、情绪线清晰的作品，如《雾港归途》《无声放映》。米唅影视建议关闭通知，一次看完，讨论欲往往在片尾字幕里出现。</p>
+      </div>
+      <div class="card" style="padding:24px 24px 22px;">
+        <h3>家庭共看 · 适合讨论</h3>
+        <p style="margin-top:8px;">《山海手记》《星尘邮局》这类作品信息密度适中，长辈与孩子都能跟上。米唅影视提醒提前确认字幕大小与音量设置。</p>
+      </div>
+      <div class="card" style="padding:24px 24px 22px;">
+        <h3>碎片时间 · 适合放松</h3>
+        <p style="margin-top:8px;">单集信息量明确的短剧集是较优选择，如《城市来信》。米唅影视建议先看两集再决定是否追完，避免中途弃剧。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于米唅影视的常见问答</h2>
+      <p>这里整理了读者对米唅影视最常提出的几个问题，点击标题即可展开答案。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq">
+        <button class="q" type="button" aria-expanded="false">米唅影视主要提供哪些内容？<span class="plus" aria-hidden="true"></span></button>
+        <div class="a"><p>米唅影视围绕剧集、电影、纪录片与动画做内容聚合与推荐，同时提供影片解析、行业资讯与观影指南。所有条目都标注了类型与适合人群，便于快速判断。</p></div>
+      </div>
+      <div class="faq">
+        <button class="q" type="button" aria-expanded="false">米唅影视的片单多久更新一次？<span class="plus" aria-hidden="true"></span></button>
+        <div class="a"><p>精选片单按周更新，资讯栏目每周更新三期左右。遇到重要的影视话题或集中上线的内容，米唅影视会额外补充专题页面。</p></div>
+      </div>
+      <div class="faq">
+        <button class="q" type="button" aria-expanded="false">如何在米唅影视记录自己想看的内容？<span class="plus" aria-hidden="true"></span></button>
+        <div class="a"><p>在米唅影视的精选卡片上，可以点击“喜欢”记录偏好，也可以使用收藏状态标记待看内容。状态会即时反馈在当前页面上，方便下次回来继续浏览。</p></div>
+      </div>
+      <div class="faq">
+        <button class="q" type="button" aria-expanded="false">米唅影视的内容评价标准是什么？<span class="plus" aria-hidden="true"></span></button>
+        <div class="a"><p>米唅影视主要从叙事结构、人物塑造、影像表达和信息完整度四个维度整理内容条目，不用单一分数概括作品，而是在描述里写清判断依据。</p></div>
+      </div>
+      <div class="faq">
+        <button class="q" type="button" aria-expanded="false">可以向米唅影视投稿吗？<span class="plus" aria-hidden="true"></span></button>
+        <div class="a"><p>可以。米唅影视欢迎围绕影视内容的长文投稿，包括片单整理、类型观察与观影笔记。页脚的“影评投稿”入口会打开一个简单的信息提交窗口。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0;">
+  <div class="container">
+    <div class="cta">
+      <div>
+        <h2>订阅米唅影视每周片单</h2>
+        <p>每周一封信，包含米唅影视的本周精选、资讯摘要与观影提醒。不频繁打扰，随时可以退订。留下邮箱即可加入。</p>
+      </div>
+      <div>
+        <form id="subForm">
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="订阅邮箱地址" required>
+          <button type="submit">订阅</button>
+        </form>
+        <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site" id="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="logo"><span class="mark" aria-hidden="true">米</span>米唅影视</div>
+        <p>米唅影视是一个专注影视内容聚合与推荐的中文影视品牌，围绕剧集、电影、纪录片与动画整理清晰片单，提供影片解析与行业资讯。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#featured">精选推荐</a></li>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#insight">影视资讯</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">订阅片单</a></li>
+          <li><a href="#" data-action="copy">复制页面链接</a></li>
+          <li><a href="#" data-action="submit">影评投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注与反馈</h4>
+        <ul>
+          <li><a href="#" data-action="share">分享米唅影视</a></li>
+          <li><a href="#" data-action="report">内容问题反馈</a></li>
+          <li><a href="#top-hero">返回首页顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 米唅影视 · 影视内容聚合与推荐</span>
+      <div class="tags">
+        <a href="#featured">米唅影视在线观影</a>
+        <a href="#insight">米唅影视影视资讯</a>
+        <a href="#guide">观影指南</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="top" type="button" aria-label="回到顶部">↑</button>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭窗口">×</button>
+    <h3 id="modalTitle">信息提交</h3>
+    <p id="modalDesc">请填写以下信息。</p>
+    <form id="modalForm">
+      <input type="text" id="modalName" placeholder="你的称呼" aria-label="你的称呼" required>
+      <input type="email" id="modalEmail" placeholder="邮箱地址" aria-label="邮箱地址" required>
+      <textarea id="modalText" rows="3" placeholder="简要描述" aria-label="简要描述"></textarea>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">提交</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.mihanyingshi.example/#website",
+      "url": "https://www.mihanyingshi.example/",
+      "name": "米唅影视",
+      "description": "米唅影视专注影视内容聚合与推荐，提供在线观影入口、剧集资讯与影片解析。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.mihanyingshi.example/#organization",
+      "name": "米唅影视",
+      "alternateName": "米唅影视在线观影",
+      "url": "https://www.mihanyingshi.example/",
+      "description": "米唅影视是一个专注影视内容聚合与推荐的中文影视品牌。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var navMain = document.getElementById('navMain');
+  burger.addEventListener('click', function(){
+    var open = navMain.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navMain.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMain.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* filter chips + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type') || '';
+      var name = (card.getAttribute('data-name') || '') + ' ' + card.textContent;
+      var okType = currentFilter === 'all' || type === currentFilter;
+      var okQuery = !currentQuery || name.toLowerCase().indexOf(currentQuery) !== -1;
+      var show = okType && okQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+      toast('已筛选：' + chip.textContent);
+    });
+  });
+
+  var navSearch = document.getElementById('navSearch');
+  var navSearchBtn = document.getElementById('navSearchBtn');
+  function runSearch(){
+    currentQuery = navSearch.value.trim().toLowerCase();
+    applyFilter();
+    var target = document.getElementById('featured');
+    if(target){ target.scrollIntoView({behavior:'smooth', block:'start'}); }
+    if(currentQuery){
+      var count = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      toast(count > 0 ? ('找到 ' + count + ' 条相关内容') : '暂无匹配的影视内容');
+    }
+  }
+  navSearchBtn.addEventListener('click', runSearch);
+  navSearch.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  navSearch.addEventListener('input', function(){
+    if(navSearch.value.trim() === ''){ currentQuery = ''; applyFilter(); }
+  });
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var b = btn.querySelector('b');
+      var val = liked ? base + 1 : base;
+      b.textContent = val;
+      btn.innerHTML = (liked ? '♥ 已喜欢 ' : '♡ 喜欢 ') + '<b>' + val + '</b>';
+      if(liked){ toast('已加入米唅影视偏好记录'); }
+    });
+  });
+
+  /* article expand */
+  document.querySelectorAll('[data-open-article]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var art = btn.closest('.article');
+      var full = art.querySelector('.full-text');
+      if(!full) return;
+      var open = !full.hidden;
+      full.hidden = open;
+      btn.textContent = open ? '展开阅读' : '收起内容';
+      if(!open){ toast('展开完整解析'); }
+    });
+  });
+
+  /* faq accordion */
+  document.querySelectorAll('.faq').forEach(function(faq){
+    var q = faq.querySelector('button.q');
+    var a = faq.querySelector('.a');
+    q.addEventListener('click', function(){
+      var isOpen = faq.classList.contains('open');
+      document.querySelectorAll('.faq.open').forEach(function(other){
+        if(other !== faq){
+          other.classList.remove('open');
+          other.querySelector('.a').style.maxHeight = '0px';
+          other.querySelector('button.q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        faq.classList.remove('open');
+        a.style.maxHeight = '0px';
+        q.setAttribute('aria-expanded','false');
+      }else{
+        faq.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* subscribe form */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      subMsg.textContent = '请填写有效的邮箱地址。';
+      return;
+    }
+    subMsg.textContent = '订阅成功，米唅影视每周片单将发送至 ' + email + '。';
+    subForm.reset();
+    toast('订阅成功，感谢关注米唅影视');
+  });
+
+  /* back to top */
+  var topBtn = document.getElementById('top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* modal */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalForm = document.getElementById('modalForm');
+  var lastFocus = null;
+
+  function openModal(title, desc, btnText){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modal.querySelector('button[type="submit"]').textContent = btnText || '提交';
+    modal.classList.add('show');
+    modal.querySelector('#modalName').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modalForm.reset();
+    if(lastFocus && lastFocus.focus){ lastFocus.focus(); }
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ closeModal(); }
+  });
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    toast('提交成功，米唅影视编辑组会尽快查看');
+  });
+
+  /* footer actions */
+  document.querySelectorAll('[data-action]').forEach(function(link){
+    link.addEventListener('click', function(e){
+      e.preventDefault();
+      var action = link.getAttribute('data-action');
+      if(action === 'copy'){
+        var url = window.location.href;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(function(){
+            toast('页面链接已复制');
+          }).catch(function(){
+            toast('复制失败，请手动复制地址栏链接');
+          });
+        }else{
+          var tmp = document.createElement('textarea');
+          tmp.value = url;
+          document.body.appendChild(tmp);
+          tmp.select();
+          try{ document.execCommand('copy'); toast('页面链接已复制'); }
+          catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+          document.body.removeChild(tmp);
+        }
+      }else if(action === 'share'){
+        if(navigator.share){
+          navigator.share({title: document.title, url: window.location.href}).then(function(){
+            toast('感谢分享米唅影视');
+          }).catch(function(){});
+        }else{
+          toast('可复制页面链接后分享给朋友');
+        }
+      }else if(action === 'submit'){
+        openModal('影评投稿入口', '欢迎向米唅影视投稿影视解析、片单整理或观影笔记。请简要填写联系方式与选题方向。', '提交投稿');
+      }else if(action === 'report'){
+        openModal('内容问题反馈', '如果发现米唅影视页面上的信息有误，请告知我们，编辑组会核实处理。', '提交反馈');
+      }
+    });
+  });
+
+  /* smooth anchor offset for sticky header */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href');
+      if(id.length < 2) return;
+      var target = document.querySelector(id);
+      if(!target) return;
+      e.preventDefault();
+      var offset = 78;
+      var top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+      window.scrollTo({top: top, behavior:'smooth'});
+    });
+  });
+
+})();
+</script>
+
+</body>
+</html>
