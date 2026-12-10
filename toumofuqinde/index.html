@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>偷摸父亲的捷豹_偷摸父亲的捷豹背后故事_偷摸父亲的捷豹车友分享</title>
+<meta name="description" content="偷摸父亲的捷豹，一段关于青春、车库与驾驶初体验的记忆。记录偷摸父亲的捷豹的由来、细节、车主心得与城市夜驾故事，分享真实的家庭用车温情。">
+<meta name="theme-color" content="#123a5e">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#123a5e;
+  --brand-2:#1f6fa8;
+  --accent:#d9a13b;
+  --ink:#1b2430;
+  --muted:#5c6b7a;
+  --line:#dde5ed;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,58,94,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* 顶部导航 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.18rem;font-weight:800;color:var(--brand);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:1.4rem;list-style:none;flex-wrap:wrap}
+.nav-links a{font-size:.95rem;color:var(--ink);font-weight:600;padding:.25rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand-2);border-bottom-color:var(--accent);text-decoration:none}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--brand);cursor:pointer;
+}
+@media (max-width:820px){
+  .burger{display:inline-block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;flex-direction:column;gap:0;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav-links.open{max-height:520px}
+  .nav-links li{border-top:1px solid var(--line)}
+  .nav-links a{display:block;padding:.85rem 6vw}
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(140deg,#0d2a45 0%,#123a5e 45%,#1f6fa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(217,161,59,.28),transparent 45%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4rem 0 4.4rem;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.28;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{margin-top:1.1rem;color:#d7e5f2;font-size:clamp(.95rem,1.6vw,1.08rem)}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.7rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#1b2430}
+.btn-primary:hover,.btn-primary:focus-visible{background:#efb64f;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(217,161,59,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.16)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0 3rem;gap:1.8rem}
+}
+
+/* 通用区块 */
+section{padding:3.6rem 0}
+.section-head{margin-bottom:2rem;max-width:760px}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.18em;
+  color:var(--brand-2);background:#e4eef7;border-radius:999px;padding:.22rem .8rem;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem);color:var(--brand);line-height:1.35}
+h3{font-size:1.1rem;color:var(--brand);margin-bottom:.4rem}
+.section-head p{color:var(--muted);margin-top:.7rem}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 8px rgba(18,58,94,.04);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d6e8}
+.card p{color:var(--muted);font-size:.94rem;margin-top:.5rem}
+.num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.1rem;height:2.1rem;border-radius:10px;background:#e4eef7;color:var(--brand);
+  font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+
+/* 故事版式 */
+.story{display:grid;grid-template-columns:.92fr 1.08fr;gap:2.4rem;align-items:center}
+.story figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.story figure img{aspect-ratio:5/4;object-fit:cover}
+.story p{color:#38485a;margin-top:.9rem}
+@media (max-width:820px){.story{grid-template-columns:1fr;gap:1.5rem}}
+
+/* 时间轴 */
+.timeline{position:relative;margin-top:1.4rem;padding-left:1.6rem;border-left:2px solid #cddDEB}
+.tl-item{position:relative;padding:0 0 1.7rem .4rem}
+.tl-item::before{
+  content:"";position:absolute;left:-2.02rem;top:.42rem;width:.75rem;height:.75rem;
+  border-radius:50%;background:var(--brand-2);border:3px solid #fff;box-shadow:0 0 0 2px #cddDEB;
+}
+.tl-item strong{color:var(--brand)}
+.tl-item p{color:var(--muted);font-size:.94rem}
+
+/* 筛选 + 列表 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 260px;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input::placeholder{color:#93a3b3}
+.note{font-size:.86rem;color:var(--muted);margin-top:.8rem}
+.empty{padding:1.6rem;border:1px dashed #c3d6e8;border-radius:var(--radius);color:var(--muted);text-align:center;display:none}
+.empty.show{display:block}
+
+/* 体验卡 */
+.tip{display:flex;gap:1rem;align-items:flex-start}
+.tip .icon{
+  flex:0 0 auto;width:2.6rem;height:2.6rem;border-radius:14px;
+  background:linear-gradient(135deg,#1f6fa8,#123a5e);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:1.15rem;font-weight:800;
+}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q::after{content:"＋";color:var(--brand-2);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* 互动条 */
+.interact{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+  margin-top:1.6rem;padding-top:1.2rem;border-top:1px dashed var(--line);
+}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.5rem 1.1rem;font-size:.9rem;font-weight:700;color:var(--brand);
+  cursor:pointer;display:inline-flex;align-items:center;gap:.45rem;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.act:hover{background:#eef5fb;border-color:var(--brand-2);transform:translateY(-1px)}
+.act.on{background:var(--accent);border-color:var(--accent);color:#1b2430}
+.act.saved{background:#e7f2e9;border-color:#8bbf95;color:#1d5b34}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#123a5e,#1f6fa8);color:#fff;border-radius:22px;
+  padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff}
+.cta p{color:#d7e5f2;max-width:640px;margin:.8rem auto 1.5rem}
+
+/* 页脚 */
+footer.site{background:#0d2a45;color:#c5d7e6;padding:3rem 0 1.6rem;margin-top:2rem}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:820px){footer .cols{grid-template-columns:1fr;gap:1.4rem}}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer ul{list-style:none}
+footer li{margin-bottom:.45rem}
+footer a{color:#c5d7e6;font-size:.92rem}
+footer a:hover,footer a:focus-visible{color:var(--accent)}
+footer .brandline{font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.5rem}
+footer p{font-size:.9rem;color:#9db5c9}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8ea7bd;text-align:center;
+}
+
+/* 回到顶部 */
+#top-btn{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,transform .2s;
+}
+#top-btn.show{opacity:1;visibility:visible}
+#top-btn:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#102a41;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;visibility:hidden;transition:.3s;z-index:70;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">偷摸父亲的捷豹<span>·</span>车库记忆</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#origin">由来</a></li>
+      <li><a href="#details">细节</a></li>
+      <li><a href="#timeline">经过</a></li>
+      <li><a href="#notes">手记</a></li>
+      <li><a href="#tips">心得</a></li>
+      <li><a href="#faq">问答</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">偷摸父亲的捷豹：<em>一次关于好奇、敬畏与成长的夜驾记忆</em></h1>
+        <p class="lead">偷摸父亲的捷豹，是很多人少年时代没说出口的秘密。它不只是一台车，而是一段被车钥匙、车库灯和深夜微风收藏起来的故事。我们记录这段经历，也记录它留下的驾驶分寸与家庭温度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#origin">读这段故事</a>
+          <a class="btn btn-ghost" href="#notes">看车友手记</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=70" alt="夜色中停靠在车库门口的捷豹轿车，车身反射暖色灯光" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 由来 -->
+  <section id="origin" aria-labelledby="originTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">由来</span>
+        <h2 id="originTitle">偷摸父亲的捷豹，是怎么变成一段共同记忆的</h2>
+        <p>很多关于偷摸父亲的捷豹的讲述，都从一把挂在玄关的备用钥匙开始。车停在楼下，父亲出差，钥匙没带走，少年第一次认真打量那台车。</p>
+      </div>
+      <div class="story">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1494905998402-395d579af36f?auto=format&fit=crop&w=1000&q=70" alt="老式车库内景，工具墙与一辆深色捷豹轿车相邻" loading="lazy" width="1000" height="800">
+        </figure>
+        <div>
+          <p>偷摸父亲的捷豹，并不是一句简单的调皮。那台车是父亲工作多年后给自己的奖励，车漆保养得很仔细，方向盘上还留着淡淡的皮革味。少年第一次坐进驾驶位，手心出汗，先摸的是座椅调节，再摸的是档位。</p>
+          <p>真正让人记住的，往往不是开得多快，而是那条绕小区三圈的路线：从地下车库慢速上坡，在路灯下等一个几乎不存在的红灯，再轻踩油门回到原位。偷摸父亲的捷豹，最终留下的是一个关于分寸的提醒。</p>
+          <p>后来父子谈起这件事，父亲没有发火，只是说了一句：车可以学，但要先学会敬畏。这句话成了这段记忆里最有重量的一部分。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 细节 -->
+  <section id="details" aria-labelledby="detailsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">细节</span>
+        <h2 id="detailsTitle">偷摸父亲的捷豹，那些被记住的小细节</h2>
+        <p>偷摸父亲的捷豹之所以被反复提起，是因为细节足够具体：钥匙的皮套、发动机启动的低音、雨刷划过前挡的节奏。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>钥匙与车锁</h3>
+          <p>备用钥匙上栓着一枚旧皮扣，开锁时会有轻微的咔哒声。偷摸父亲的捷豹的第一步，往往是从这声脆响开始的。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>座椅与方向盘</h3>
+          <p>座椅记忆停在父亲习惯的位置，少年坐进去要往前挪两格。方向盘握感偏沉，提醒驾驶者要稳，这一点在偷摸父亲的捷豹的故事里被反复强调。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>发动机与声线</h3>
+          <p>冷车启动时声音低而克制，怠速稳定下来后车厢里很安静。偷摸父亲的捷豹，让人记住的是那份不张扬的质感。</p>
+        </article>
+        <article class="card">
+          <div class="num">04</div>
+          <h3>车库灯光</h3>
+          <p>车库顶灯是暖白色，车漆会把光收进去再慢慢放出来。偷摸父亲的捷豹在这种光线下显得格外修长，也格外让人紧张。</p>
+        </article>
+        <article class="card">
+          <div class="num">05</div>
+          <h3>夜路与车窗</h3>
+          <p>车窗降下一指宽，风从缝里进来，能听见远处高架的车流。偷摸父亲的捷豹，就这样被夜色和微风一起记住。</p>
+        </article>
+        <article class="card">
+          <div class="num">06</div>
+          <h3>归还的那一刻</h3>
+          <p>把车倒回原位，座椅调回去，钥匙放回玄关。偷摸父亲的捷豹的完整句号，其实是在归还时画上的。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 经过 / 时间轴 -->
+  <section id="timeline" aria-labelledby="timelineTitle" style="background:#eaf1f7">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">经过</span>
+        <h2 id="timelineTitle">偷摸父亲的捷豹，那晚的完整时间线</h2>
+        <p>把偷摸父亲的捷豹按时间重新排一遍，会发现它更像一次自我约束的练习，而不是一次冒险。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <strong>21:10 发现钥匙</strong>
+          <p>玄关抽屉里的备用钥匙还在，父亲出差前忘在了家里。偷摸父亲的捷豹的故事从这里开始。</p>
+        </div>
+        <div class="tl-item">
+          <strong>21:40 下到车库</strong>
+          <p>车库人很少，感应灯一盏盏亮起来。先绕车看了一圈，确认没有杂物，才拉开车门。</p>
+        </div>
+        <div class="tl-item">
+          <strong>21:52 熟悉操作</strong>
+          <p>没有急着点火，先摸清座椅、后视镜和档位。偷摸父亲的捷豹也需要先被读懂，再被启动。</p>
+        </div>
+        <div class="tl-item">
+          <strong>22:05 缓慢上路</strong>
+          <p>车速一直压得很低，绕小区外环一圈，遇到路口就提前减速。偷摸父亲的捷豹在这段路上学会了克制。</p>
+        </div>
+        <div class="tl-item">
+          <strong>22:26 停回原位</strong>
+          <p>倒车入库比想象中生涩，来回两次才摆正。熄火后又在车里坐了两分钟，听发动机慢慢凉下来。</p>
+        </div>
+        <div class="tl-item">
+          <strong>22:40 物归原处</strong>
+          <p>座椅归位、钥匙放回抽屉。偷摸父亲的捷豹至此结束，但这段记忆被保留了下来。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 手记：筛选 + 搜索 + 卡片交互 -->
+  <section id="notes" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">车友手记</span>
+        <h2 id="notesTitle">偷摸父亲的捷豹，车友们写下的小片段</h2>
+        <p>以下手记围绕偷摸父亲的捷豹展开，可按类型筛选，也可直接搜索关键词。</p>
+      </div>
+
+      <div class="search-row">
+        <input id="search" type="search" placeholder="搜索手记，例如：钥匙、夜路、分寸" aria-label="搜索车友手记">
+        <button class="chip" id="resetBtn" type="button">重置</button>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="按类别筛选手记">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="car" type="button">车辆细节</button>
+        <button class="chip" data-cat="road" type="button">夜路体验</button>
+        <button class="chip" data-cat="family" type="button">家庭记忆</button>
+      </div>
+
+      <div class="grid grid-3" id="noteList">
+        <article class="card note-card" data-cat="family">
+          <h3>钥匙上的皮扣</h3>
+          <p>偷摸父亲的捷豹那年，我最先记住的是钥匙上那枚旧皮扣。后来父亲把车换了，皮扣还留着。</p>
+        </article>
+        <article class="card note-card" data-cat="car">
+          <h3>座椅记忆的两格</h3>
+          <p>座椅记忆停在父亲的位置，我坐进去要往前挪两格。偷摸父亲的捷豹的紧张感，就从这两格开始。</p>
+        </article>
+        <article class="card note-card" data-cat="road">
+          <h3>绕小区的那三圈</h3>
+          <p>没敢上主路，只在小区外环绕了三圈。偷摸父亲的捷豹让我第一次明白，慢比快更难。</p>
+        </article>
+        <article class="card note-card" data-cat="car">
+          <h3>怠速时的安静</h3>
+          <p>车停稳后车厢里很静，只听见空调出风。偷摸父亲的捷豹在那几分钟里教人冷静。</p>
+        </article>
+        <article class="card note-card" data-cat="family">
+          <h3>父亲的那句话</h3>
+          <p>父亲知道后只说“先学会敬畏”。这句话后来成了偷摸父亲的捷豹这段记忆里最重要的注脚。</p>
+        </article>
+        <article class="card note-card" data-cat="road">
+          <h3>夜风从窗缝进来</h3>
+          <p>车窗降下一指宽，风的声音很轻。偷摸父亲的捷豹在夜色里显得格外温和，也格外提醒人守规矩。</p>
+        </article>
+        <article class="card note-card" data-cat="car">
+          <h3>倒车入库两次</h3>
+          <p>第一把没摆正，第二把才停好。偷摸父亲的捷豹的收尾，其实比启动更考验耐心。</p>
+        </article>
+        <article class="card note-card" data-cat="family">
+          <h3>车库灯下的等待</h3>
+          <p>母亲在楼上等，车库灯一直亮着。偷摸父亲的捷豹结束后，那盏灯成了记忆里的背景。</p>
+        </article>
+        <article class="card note-card" data-cat="road">
+          <h3>提前减速的习惯</h3>
+          <p>那次之后，路口提前减速成了我的习惯。偷摸父亲的捷豹留下的不是速度感，而是分寸感。</p>
+        </article>
+      </div>
+      <div class="empty" id="empty">没有匹配的手记，换个关键词试试。</div>
+      <p class="note" id="countText" aria-live="polite"></p>
+
+      <div class="interact">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 喜欢 <span id="likeNum">128</span></button>
+        <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="act" id="copyBtn">🔗 复制链接</button>
+        <button class="act" id="shareBtn">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 心得 -->
+  <section id="tips" aria-labelledby="tipsTitle" style="background:#eaf1f7">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">心得</span>
+        <h2 id="tipsTitle">从偷摸父亲的捷豹，学到四件关于驾驶的小事</h2>
+        <p>偷摸父亲的捷豹不是鼓励模仿，而是提醒每一个坐到驾驶位的人：先懂规则，再谈感受。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card tip">
+          <div class="icon">1</div>
+          <div>
+            <h3>先熟悉，再启动</h3>
+            <p>座椅、后视镜、档位、驻车，任何一项不熟悉都不要急着点火。偷摸父亲的捷豹这段记忆里，最值得保留的就是这份谨慎。</p>
+          </div>
+        </div>
+        <div class="card tip">
+          <div class="icon">2</div>
+          <div>
+            <h3>慢，是一种能力</h3>
+            <p>低速绕行、提前减速、留足距离，这些动作比踩油门更难。偷摸父亲的捷豹之所以被记住，是因为它全程都很慢。</p>
+          </div>
+        </div>
+        <div class="card tip">
+          <div class="icon">3</div>
+          <div>
+            <h3>归还比借用更重要</h3>
+            <p>把座椅调回去，把钥匙放回原处，把车停正。偷摸父亲的捷豹真正完整的那一刻，是物归原处的瞬间。</p>
+          </div>
+        </div>
+        <div class="card tip">
+          <div class="icon">4</div>
+          <div>
+            <h3>敬畏是最好的配置</h3>
+            <p>再好的车也需要驾驶者保持清醒。偷摸父亲的捷豹教会人的，是把敬畏放在所有操作之前。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">你也有关于偷摸父亲的捷豹的记忆吗</h2>
+        <p>那段记忆可能是一把钥匙、一段夜路，或者父亲一句轻描淡写的话。把它们留下来，让偷摸父亲的捷豹不只属于一个人。</p>
+        <button class="btn btn-primary" id="submitBtn" type="button">写下我的片段</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">问答</span>
+        <h2 id="faqTitle">关于偷摸父亲的捷豹的常见疑问</h2>
+        <p>围绕偷摸父亲的捷豹，整理了几个被问得最多的问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">偷摸父亲的捷豹这个说法是什么意思？</button>
+          <div class="faq-a"><p>它指的是一段少年时期趁父亲不在，悄悄接触家中那台捷豹轿车的经历。核心不是“偷”，而是好奇、紧张和后来学会的分寸。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">偷摸父亲的捷豹值得被反复讲述吗？</button>
+          <div class="faq-a"><p>值得，因为它包含了一个人第一次面对机械、规则和责任时的真实反应。偷摸父亲的捷豹留下的更多是提醒，而不是炫耀。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如果父亲发现了怎么办？</button>
+          <div class="faq-a"><p>诚实说明过程，比掩饰更有用。偷摸父亲的捷豹的故事里，父亲的态度往往决定了这段记忆最终是紧张还是温暖。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这段经历对后来驾驶有帮助吗？</button>
+          <div class="faq-a"><p>有帮助。提前减速、熟悉车辆、物归原处这些习惯，都来自那次紧张体验。偷摸父亲的捷豹让人更早理解驾驶的分量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面里的手记是真实故事吗？</button>
+          <div class="faq-a"><p>页面手记围绕偷摸父亲的捷豹这一主题进行整理与呈现，用于记录相似的记忆片段和驾驶感受，供车友参考与交流。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <div class="brandline">偷摸父亲的捷豹·车库记忆</div>
+      <p>记录一段关于好奇心、家庭与驾驶分寸的记忆。偷摸父亲的捷豹，提醒每一位驾驶者先敬畏，再出发。</p>
+    </div>
+    <div>
+      <h3>页内导航</h3>
+      <ul>
+        <li><a href="#origin">由来</a></li>
+        <li><a href="#details">细节</a></li>
+        <li><a href="#timeline">经过</a></li>
+        <li><a href="#notes">手记</a></li>
+        <li><a href="#faq">问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>相关话题</h3>
+      <ul>
+        <li><a href="#notes">偷摸父亲的捷豹车友分享</a></li>
+        <li><a href="#tips">偷摸父亲的捷豹驾驶心得</a></li>
+        <li><a href="#timeline">偷摸父亲的捷豹夜驾记忆</a></li>
+        <li><a href="#details">偷摸父亲的捷豹车辆细节</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copyright">© 2026 偷摸父亲的捷豹·车库记忆　内容为记忆与交流整理</div>
+</footer>
+
+<button id="top-btn" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"偷摸父亲的捷豹·车库记忆",
+  "url":"https://example.com/",
+  "description":"偷摸父亲的捷豹，一段关于青春、车库与驾驶初体验的记忆，记录由来、细节、经过与车友手记。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"偷摸父亲的捷豹·车库记忆"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var filterWrap = document.getElementById('filters');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.note-card'));
+  var searchInput = document.getElementById('search');
+  var emptyEl = document.getElementById('empty');
+  var countEl = document.getElementById('countText');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.getAttribute('data-cat') === currentCat);
+      var textOk = q === '' || card.textContent.toLowerCase().indexOf(q) !== -1;
+      var visible = catOk && textOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyEl.classList.toggle('show', shown === 0);
+    countEl.textContent = '当前显示 ' + shown + ' 条手记' + (currentCat === 'all' ? '' : '（已按类别筛选）');
+  }
+
+  filterWrap.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.chip[data-cat]') : null;
+    if(!btn) return;
+    Array.prototype.forEach.call(filterWrap.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+    });
+    btn.classList.add('active');
+    currentCat = btn.getAttribute('data-cat');
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('resetBtn').addEventListener('click', function(){
+    searchInput.value = '';
+    currentCat = 'all';
+    Array.prototype.forEach.call(filterWrap.querySelectorAll('.chip'), function(c){
+      c.classList.toggle('active', c.getAttribute('data-cat') === 'all');
+    });
+    applyFilter();
+    toast('已重置筛选条件');
+  });
+  applyFilter();
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeNum.textContent, 10) || 0;
+    likeNum.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    toast(liked ? '感谢喜欢，已记录你的心意' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    toast(saved ? '已收藏到本地状态' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，可分享给车友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ toast('复制失败，请手动复制地址栏'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ toast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    toast('可分享到车友群，聊聊你的偷摸父亲的捷豹记忆');
+  });
+
+  /* 投稿入口 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    toast('投稿入口已开启：在评论区写下你的偷摸父亲的捷豹片段');
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.contains('open');
+      Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(it){
+        it.classList.remove('open');
+        var q = it.querySelector('.faq-q');
+        if(q) q.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('top-btn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
